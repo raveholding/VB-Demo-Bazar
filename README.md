@@ -21,6 +21,10 @@ La demo pasa del sistema liviano de octubre al **Sistema VB completo** (la misma
 - **Promociones de ejemplo:** 2x1 en tazas · −15 % llevando 3 productos de bazar, mate o Navidad · combo electro + cocina −10 % · por mayor desde $ 150.000 −15 % y desde $ 300.000 −25 % · cupón de bienvenida `TIKTOK10`.
 - **Panel ordenado (V27.42):** «Vender POS» (F1) arriba, botones grandes «¿Qué querés hacer?» y 9 secciones sin entradas repetidas: Resumen · Ventas y caja · Pedidos y reparto · Productos y stock · Clientes y Club · Finanzas · Equipo · Menú y web · Sistema. Caja con cortes X/Z, Fiado y cuenta corriente, presupuestos, mermas y devoluciones, proveedores y compras, Club (niveles, cumpleaños, monedero, gift cards, ruleta), atención al cliente con centro de canales, reparto con hoja de ruta, Recursos Humanos, finanzas y contabilidad, redes y canales de venta (TikTok, Instagram/Facebook, WhatsApp, Google Shopping, Marketplaces), auditoría y configuración.
 
+## Checkout online (como Empretienda)
+En el carrito, **«Finalizar compra»**: tus datos → entrega (retiro sin cargo, o código postal → cadetería, Andreani o Correo Argentino a domicilio o sucursal, con precio y demora) → pago (**Mercado Pago** con cuotas, **transferencia con −10 %** o **efectivo al retirar**). El pedido entra solo a *Pedidos online y envíos* con el stock reservado y el estado del pago; las transferencias se confirman con un botón. El cliente ve su número de pedido y puede seguirlo desde *Ayuda → Seguí tu pedido*. Se configura en *Menú y web → Tienda online → Checkout y cobros*.
+En la demo el pago con Mercado Pago se **simula**; para cobrar de verdad falta la función de servidor del comercio que crea el pago con su Access Token y recibe la confirmación. Prueba: `python3 fuentes/fx_checkout_test.py index.html` → 50/50.
+
 ## La demo anterior
 La versión de octubre (con temporadas, kits y garantías y service como pantallas propias) sigue disponible sin cambios en [`clasica/`](clasica/index.html). En el sistema nuevo los kits se arman como combos y promociones; **garantías y service no tiene todavía una pantalla propia** (pendiente si el cliente la pide).
 
