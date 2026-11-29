@@ -1,27 +1,35 @@
-# Bazar Salta · Demo Sistema VB 26
+# Bazar Salta · Demo Sistema VB (V27)
 
-Demo funcional en un solo archivo (`index.html`, HTML5 + JavaScript, sin dependencias) para **Bazar Salta**: artículos de temporada, bazar y electro de cocina, con venta por Tienda Nube y videos de TikTok.
+Demo para **Bazar Salta**: bazar, cocina, electro de cocina y artículos de temporada (verano y Navidad), con venta por WhatsApp, TikTok y tienda online.
+Un solo archivo `index.html` (HTML5, app instalable, datos en el navegador). Desarrollado por **Vincular Business** · (387) 4484132 · vincularbusiness@gmail.com
 
-Desarrollado por **Vincular Business**.
+- **Tienda pública:** `#menu` (se abre sola).
+- **Panel del equipo:** `#acceso` (también con doble toque sobre el logo de la tienda).
 
-## Qué incluye
-- **Menú público** (celular primero): catálogo con búsqueda y categorías, kits, tira de videos de TikTok con código, cuenta regresiva de temporada, carrito que arma el pedido por WhatsApp, Club de sellos, botón de arrepentimiento y botón de baja de servicio.
-- **Panel del equipo** (`#acceso`): ventas en mostrador, pedidos, caja con arqueo ciego, inventario, proveedores, temporadas, kits, garantías y service, TikTok, Tienda Nube (simulada), inteligencia, clientes, club, cupones, personal, tareas, menú público, importar y exportar, roles y auditoría.
-
-## Usuarios de prueba
 | Usuario | PIN |
 |---|---|
 | ADMIN | 1234 |
 | Supervisor | 1111 |
 | Mostrador | 0000 |
+| Repartidor | 3333 |
 
-## Datos: en blanco o de ejemplo
-- Panel → **Configuración** → *Cargar datos de ejemplo* / *Dejar la demo en blanco*.
-- Por enlace: `?demo=ejemplo` (restaura los datos de ejemplo) o `?demo=blank` (arranca en blanco).
-- Los datos se guardan solo en el navegador (localStorage). Panel → Configuración → *Ejecutar pruebas* corre 21 pruebas de las reglas del negocio sin tocar los datos.
+## Qué cambió (2026-11-29)
+La demo pasa del sistema liviano de octubre al **Sistema VB completo** (la misma base que Almacén RAVE V27.45 y la demo de Accesorios para Ellos), con el catálogo y los colores de Bazar Salta (ciruela, frambuesa y sol sobre crema):
 
-## Pendientes antes de usar con el cliente real
-- El número de WhatsApp del comercio es un **marcador de ejemplo** (`5493870000000`): se cambia en Panel → Menú público.
-- Dirección, redes y enlaces son de ejemplo.
-- Los textos legales son de ejemplo: validar con asesoría legal antes de publicar.
-- La facturación (ARCA) y las integraciones son simuladas.
+- **Tienda con frente profesional:** anuncios que rotan (con la cuenta regresiva a Navidad), encabezado con menú de categorías, portada grande, beneficios (envíos, medios de pago, retiro, WhatsApp), «Comprá por categoría», **Los infaltables**, banners de cupón `TIKTOK10` y precio por mayor, **Visto en TikTok** con códigos BZ-101…BZ-108 que se buscan en el buscador, tienda con buscador y filtros, ficha con galería y zoom, carrito con cupón, envío y pago, pedido por WhatsApp, Club de sellos con tarjeta en el celular, favoritos, app instalable y pie completo (Cómo comprar, envíos, medios de pago, botón de arrepentimiento).
+- **Catálogo de ejemplo (21 productos, con ilustración propia):** Cocina (sartén, olla, utensilios, tabla), Mesa y vajilla (vasos, tazas, cubiertos), Mate y café (termo, mate, cafetera italiana), Electro de cocina (licuadora, pava eléctrica, tostadora, freidora de aire, batidora), Verano y temporada (ventilador, conservadora, jarra) y Navidad (árbol, luces LED, bolas).
+- **Promociones de ejemplo:** 2x1 en tazas · −15 % llevando 3 productos de bazar, mate o Navidad · combo electro + cocina −10 % · por mayor desde $ 150.000 −15 % y desde $ 300.000 −25 % · cupón de bienvenida `TIKTOK10`.
+- **Panel ordenado (V27.42):** «Vender POS» (F1) arriba, botones grandes «¿Qué querés hacer?» y 9 secciones sin entradas repetidas: Resumen · Ventas y caja · Pedidos y reparto · Productos y stock · Clientes y Club · Finanzas · Equipo · Menú y web · Sistema. Caja con cortes X/Z, Fiado y cuenta corriente, presupuestos, mermas y devoluciones, proveedores y compras, Club (niveles, cumpleaños, monedero, gift cards, ruleta), atención al cliente con centro de canales, reparto con hoja de ruta, Recursos Humanos, finanzas y contabilidad, redes y canales de venta (TikTok, Instagram/Facebook, WhatsApp, Google Shopping, Marketplaces), auditoría y configuración.
+
+## La demo anterior
+La versión de octubre (con temporadas, kits y garantías y service como pantallas propias) sigue disponible sin cambios en [`clasica/`](clasica/index.html). En el sistema nuevo los kits se arman como combos y promociones; **garantías y service no tiene todavía una pantalla propia** (pendiente si el cliente la pide).
+
+## Cómo se arma
+`./build.sh` toma la base de Accesorios para Ellos (Sistema VB desde `AlmacenRAVE/fuente` → `build_newlook.py` → `patch_ur.py` + `patch_ape.py`, con el frente `fx_front`) y aplica `fuentes/patch_bazar.py` (catálogo, promociones, textos, colores y logos). Textos de la portada e ilustraciones: `fuentes/fx_cfg_bazar.js`. Logos: `fuentes/mk_logo.py`. App instalable: `fuentes/pwa_bazar.py`.
+
+Pruebas: panel 184/184 (`fuentes/ur_test.py`) y tienda 37/37 (`python3 fuentes/fx_test.py index.html termo`), en Chromium (computadora y celular). No se probó en Safari ni en celulares físicos.
+
+## Pendientes antes de usarla con el cliente real
+- Todo es de **ejemplo**: precios, stock, clientes, videos y vistas de TikTok, dirección y horario. El WhatsApp de la demo es el de Vincular Business; se cambia en Configuración.
+- Las ilustraciones no son fotos: las fotos y videos reales se cargan en Productos → *Variantes, fotos y video*.
+- Pagos, envíos, facturación y redes son simulados en la demo.
