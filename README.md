@@ -27,7 +27,7 @@ La versión de octubre (con temporadas, kits y garantías y service como pantall
 ## Cómo se arma
 `./build.sh` toma la base de Accesorios para Ellos (Sistema VB desde `AlmacenRAVE/fuente` → `build_newlook.py` → `patch_ur.py` + `patch_ape.py`, con el frente `fx_front`) y aplica `fuentes/patch_bazar.py` (catálogo, promociones, textos, colores y logos). Textos de la portada e ilustraciones: `fuentes/fx_cfg_bazar.js`. Logos: `fuentes/mk_logo.py`. App instalable: `fuentes/pwa_bazar.py`.
 
-Pruebas: panel 184/184 (`fuentes/ur_test.py`) y tienda 37/37 (`python3 fuentes/fx_test.py index.html termo`), en Chromium (computadora y celular). No se probó en Safari ni en celulares físicos.
+Pruebas: panel 184/184 (`fuentes/ur_test.py`) y tienda 49/49 (incluye el carrito) (`python3 fuentes/fx_test.py index.html termo`), en Chromium (computadora y celular). No se probó en Safari ni en celulares físicos.
 
 ## Pendientes antes de usarla con el cliente real
 - Todo es de **ejemplo**: precios, stock, clientes, videos y vistas de TikTok, dirección y horario. El WhatsApp de la demo es el de Vincular Business; se cambia en Configuración.
