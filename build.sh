@@ -12,4 +12,4 @@ FX_CFG="$PWD/fuentes/fx_cfg_bazar.js" python3 "$APE/fuentes/patch_ur.py" index.h
 python3 "$APE/fuentes/patch_ape.py" index.html
 python3 fuentes/patch_bazar.py index.html
 VER=$(grep -o '"ver": "[^"]*"' index.html | head -1 | cut -d'"' -f4)
-APE="$APE" python3 fuentes/pwa_bazar.py . "bazar $VER"
+APE="$APE" python3 fuentes/pwa_bazar.py . "bazar $VER · armado $(date -u +%Y%m%d%H%M)"
