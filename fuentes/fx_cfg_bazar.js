@@ -1,6 +1,6 @@
 /* Textos del frente de la tienda e ilustraciones de los productos · Bazar Salta (bazar, cocina, electro y temporada) */
 window.FX={kicker:'Temporada de fiestas y verano · Salta',title:'Todo para tu casa,<br><em>en un solo lugar</em>',
- sub:'Bazar, cocina, electro y temporada. Lo que viste en TikTok, a un toque: te confirmamos stock, envío y pago por WhatsApp.',
+ sub:'Bazar, cocina, electro y temporada. Comprá online y pagá con Mercado Pago, transferencia (−10 %) o en el local. Envíos a todo el país.',
  cta:'Comprar ahora',cta2:'Los infaltables',best:'Los infaltables',bestSub:'Lo que más se llevan: termos, sartenes, freidoras y deco navideña',
  shop:'Toda la tienda',shopSub:'Buscá por nombre o por el código del video de TikTok (BZ-101…)',
  about:'Bazar, cocina, electro y artículos de temporada en Salta Capital.',
