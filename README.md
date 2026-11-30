@@ -37,3 +37,9 @@ Pruebas: panel 184/184 (`fuentes/ur_test.py`) y tienda 49/49 (incluye el carrito
 - Todo es de **ejemplo**: precios, stock, clientes, videos y vistas de TikTok, dirección y horario. El WhatsApp de la demo es el de Vincular Business; se cambia en Configuración.
 - Las ilustraciones no son fotos: las fotos y videos reales se cargan en Productos → *Variantes, fotos y video*.
 - Pagos, envíos, facturación y redes son simulados en la demo.
+
+## V27.46 · cobros, legales de la web y venta fraccionada (30/11/2026)
+- **Vender fraccionado:** en Vender, cada renglón tiene «✂️ Fraccionar»: ¼, ½, ¾, otra fracción, por importe ($) o unidades sueltas del envase (cigarrillos, huevos, caramelos); el precio y el stock se descuentan en proporción.
+- **Aviso de transferencias:** cuando una venta o cobro entra por transferencia o QR, el sistema confirma **por voz** y con **notificación** que la plata ya impactó (botón «💸 Cobros» con el historial, voz y notificaciones activables y «Simular transferencia»). En la demo la acreditación es simulada; en el sistema del cliente se conecta con su cuenta de Mercado Pago u otra billetera.
+- **Pie de la web:** razón social, CUIT, condición frente al IVA, domicilio y contacto, con el **QR de Data Fiscal (F. 960/D de ARCA)** y el **botón de arrepentimiento** (Res. 424/2020): sin registrarse, entrega un código de identificación al instante y el pedido aparece en «💸 Cobros → Arrepentimientos». Los datos fiscales son de ejemplo.
+- Módulo común en `fuentes/comercio/vb_comercio.js` con la configuración `fuentes/comercio/vb_comercio_cfg.js`; se aplica con `python3 fuentes/comercio/vb_comercio.py index.html` (incluido en el armado).

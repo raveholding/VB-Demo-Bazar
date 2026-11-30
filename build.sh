@@ -13,3 +13,4 @@ python3 "$APE/fuentes/patch_ape.py" index.html
 python3 fuentes/patch_bazar.py index.html
 VER=$(grep -o '"ver": "[^"]*"' index.html | head -1 | cut -d'"' -f4)
 APE="$APE" python3 fuentes/pwa_bazar.py . "bazar $VER · armado $(date -u +%Y%m%d%H%M)"
+python3 fuentes/comercio/vb_comercio.py index.html
