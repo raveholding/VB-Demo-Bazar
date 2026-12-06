@@ -69,3 +69,7 @@ Pruebas: panel 184/184 (`fuentes/ur_test.py`) y tienda 49/49 (incluye el carrito
 
 ## V27.49 · Productos sin foto con ícono
 - En Vender, los productos que no tienen foto muestran un **ícono del producto sobre un color suave** (🧉 yerba, 🍷 vino, ⌚ reloj, 🧢 gorra…) en lugar del carrito gris. Si no hay ícono para ese producto, va la inicial. Es sólo visual: no cambia los datos.
+
+## V27.64 · estética final de Vincular Business (06/12/2026)
+- Negro y naranja como el resto de las demos; Configuración por secciones con **Funciones** que se prenden y apagan. Plan VB Pro (sistema personalizado al rubro). No cambia ninguna función.
+- Se aplica con `python3 <AlmacenRAVE>/tools/demos/vb_final.py pro index.html` (idempotente).
