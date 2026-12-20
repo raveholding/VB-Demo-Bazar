@@ -6,8 +6,8 @@
   "standalone",
   "minimal-ui"
  ],
- "background_color": "#2B1230",
- "theme_color": "#2B1230",
+ "background_color": "#242220",
+ "theme_color": "#242220",
  "scope": "./",
  "icons": [
   {
@@ -28,9 +28,9 @@
   }
  ],
  "id": "./?app=sistema",
- "name": "Bazar Salta · Sistema",
- "short_name": "Bazar Sistema",
- "description": "Sistema de gestión del local: ventas, caja, stock, clientes, reparto y atención al cliente.",
+ "name": "Bazar Demo · Sistema",
+ "short_name": "VB",
+ "description": "Sistema de gestión: ventas, caja, stock, clientes, reparto y seguridad.",
  "start_url": "./#acceso",
  "orientation": "any",
  "categories": [
