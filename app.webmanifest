@@ -27,7 +27,7 @@
    "purpose": "maskable"
   }
  ],
- "id": "./?app=sistema",
+ "id": "/?app=sistema&de=vb-demo-vb-demo-bazar-v2",
  "name": "Bazar Demo · Sistema",
  "short_name": "Bazar",
  "description": "Sistema de gestión: ventas, caja, stock, clientes, reparto y seguridad.",
